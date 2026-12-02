@@ -2,11 +2,6 @@
 
 Software engineer with an M.S. in Computer Science from Boston University. I build backend services, AI applications, and data systems, with a focus on reliability, performance, and practical results.
 
-## What I've worked on
-
-- Built Python, FastAPI, and AWS services that process content from 20+ sources and save staff 2 hours 40 minutes per cycle.
-- Reduced p95 API latency from 8 seconds to 200 milliseconds through PostgreSQL query and index optimization.
-- Built Airflow pipelines processing 10,000+ records per day from multiple sources.
 
 ## Projects
 
